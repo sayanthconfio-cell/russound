@@ -2,13 +2,11 @@
   "controllers": [
     {
       "id": 1,
-      "name": "Atrium",
+      "name": "Russound MBX-AMP",
       "ip": "172.16.74.6",
       "port": 9621,
       "zones": [
-        {"id": 1, "name": "Living Room"},
-        {"id": 2, "name": "Dining Room"},
-        {"id": 3, "name": "Kitchen"}
+        {"id": 1, "name": "Atrium"}
       ],
       "sources": [
         {"id": 1, "name": "Source 1"},

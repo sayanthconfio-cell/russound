@@ -252,11 +252,11 @@ class ZoneController extends ChangeNotifier {
     await rioClient.sendBytes(cmd);
   }
 
-  Future<void> shuffle(int zoneId) async {
-    if (controllerConfig == null) return;
-    final cmd = encodeShuffle(controllerConfig!.id, zoneId);
-    await rioClient.sendBytes(cmd);
-  }
+ Future<void> shuffle(int zoneId) async {
+  if (controllerConfig == null) return;
+  final cmd = encodeShuffle(controllerConfig!.id, zoneId);
+  await rioClient.sendBytes(cmd);
+}
 
   @override
   void dispose() {

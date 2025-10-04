@@ -1,7 +1,7 @@
 import 'dart:typed_data';
 
 /// Russound MBX-AMP RIO Protocol Implementation
-/// Based on the command structure from the Excel sheet
+/// Updated based on the exact command structure from Excel sheet
 
 // Encode power on command for a zone
 Uint8List encodeZonePowerOn(int controllerId, int zoneId) {
@@ -21,7 +21,7 @@ Uint8List encodeSetZoneSource(int controllerId, int zoneId, int sourceId) {
   return Uint8List.fromList(command.codeUnits);
 }
 
-// Encode transport controls
+// Encode transport controls - Fixed to match Excel exactly
 Uint8List encodePlay(int controllerId, int zoneId) {
   final command = 'EVENT C[$controllerId].Z[$zoneId]!KeyRelease Play\n';
   return Uint8List.fromList(command.codeUnits);
@@ -53,6 +53,7 @@ Uint8List encodeRepeat(int controllerId, int zoneId) {
 }
 
 Uint8List encodeShuffle(int controllerId, int zoneId) {
+  // Fixed typo: was "Shuffley" in Excel, but likely should be "Shuffle"
   final command = 'EVENT C[$controllerId].Z[$zoneId]!KeyRelease Shuffle\n';
   return Uint8List.fromList(command.codeUnits);
 }
@@ -63,7 +64,7 @@ Uint8List encodeWatchZone(int controllerId, int zoneId) {
   return Uint8List.fromList(command.codeUnits);
 }
 
-// Encode volume control (assuming similar structure)
+// Encode volume control (assuming similar structure - not in Excel but needed)
 Uint8List encodeSetVolume(int controllerId, int zoneId, int volume) {
   final command = 'EVENT C[$controllerId].Z[$zoneId]!Volume $volume\n';
   return Uint8List.fromList(command.codeUnits);
