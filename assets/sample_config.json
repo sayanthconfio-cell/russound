@@ -1,0 +1,25 @@
+{
+  "controllers": [
+    {
+      "id": 1,
+      "name": "Atrium",
+      "ip": "172.16.74.6",
+      "port": 9621,
+      "zones": [
+        {"id": 1, "name": "Living Room"},
+        {"id": 2, "name": "Dining Room"},
+        {"id": 3, "name": "Kitchen"}
+      ],
+      "sources": [
+        {"id": 1, "name": "Source 1"},
+        {"id": 2, "name": "Source 2"},
+        {"id": 3, "name": "Source 3"},
+        {"id": 4, "name": "Source 4"},
+        {"id": 5, "name": "Source 5"},
+        {"id": 6, "name": "Source 6"},
+        {"id": 7, "name": "Source 7"},
+        {"id": 8, "name": "Source 8"}
+      ]
+    }
+  ]
+}
